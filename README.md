@@ -15,10 +15,10 @@
 
 <!--RECENT_ACTIVITY:start-->
 1. 📦 Pushed undefined commit(s) to [kkpan11/apple-llvm-project](https://github.com/kkpan11/apple-llvm-project)<br>
-2. 🍴 Forked [kkpan11/circuitjs1](https://github.com/kkpan11/circuitjs1) from [SEVA77/circuitjs1](https://github.com/SEVA77/circuitjs1)<br>
-3. ⭐ Starred [SEVA77/circuitjs1](https://github.com/SEVA77/circuitjs1)<br>
-4. 🍴 Forked [kkpan11/BetterSPICE](https://github.com/kkpan11/BetterSPICE) from [arwidcool/BetterSPICE](https://github.com/arwidcool/BetterSPICE)<br>
-5. ⭐ Starred [arwidcool/BetterSPICE](https://github.com/arwidcool/BetterSPICE)<br>
+2. 📦 Pushed undefined commit(s) to [kkpan11/apple-llvm-project](https://github.com/kkpan11/apple-llvm-project)<br>
+3. 📦 Pushed undefined commit(s) to [kkpan11/apple-llvm-project](https://github.com/kkpan11/apple-llvm-project)<br>
+4. 🍴 Forked [kkpan11/circuitjs1](https://github.com/kkpan11/circuitjs1) from [SEVA77/circuitjs1](https://github.com/SEVA77/circuitjs1)<br>
+5. ⭐ Starred [SEVA77/circuitjs1](https://github.com/SEVA77/circuitjs1)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <h3 align="left">Connect with me:</h3>
