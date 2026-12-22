@@ -14,10 +14,10 @@
 <h3 align="left">⚡ Recent Activity:</h3>
 
 <!--RECENT_ACTIVITY:start-->
-1. 📦 Pushed undefined commit(s) to [kkpan11/apple-llvm-project](https://github.com/kkpan11/apple-llvm-project)<br>
-2. 📦 Pushed undefined commit(s) to [kkpan11/apple-llvm-project](https://github.com/kkpan11/apple-llvm-project)<br>
-3. 📦 Pushed undefined commit(s) to [kkpan11/commit-and-tag-version](https://github.com/kkpan11/commit-and-tag-version)<br>
-4. 📦 Pushed undefined commit(s) to [kkpan11/AsahiLinux-linux](https://github.com/kkpan11/AsahiLinux-linux)<br>
+1. 🍴 Forked [kkpan11/LittleArduinoProjects](https://github.com/kkpan11/LittleArduinoProjects) from [tardate/LittleArduinoProjects](https://github.com/tardate/LittleArduinoProjects)<br>
+2. ⭐ Starred [tardate/LittleArduinoProjects](https://github.com/tardate/LittleArduinoProjects)<br>
+3. 🍴 Forked [kkpan11/ps4-edk2](https://github.com/kkpan11/ps4-edk2) from [NarYuki/PS4-EDK2](https://github.com/NarYuki/PS4-EDK2)<br>
+4. ⭐ Starred [NarYuki/PS4-EDK2](https://github.com/NarYuki/PS4-EDK2)<br>
 5. 📦 Pushed undefined commit(s) to [kkpan11/apple-llvm-project](https://github.com/kkpan11/apple-llvm-project)<br>
 <!--RECENT_ACTIVITY:end-->
 
